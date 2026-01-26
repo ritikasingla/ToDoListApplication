@@ -45,5 +45,4 @@ class TodosComponent extends Component {
         )
     }
 }
-
 export default TodosComponent;
