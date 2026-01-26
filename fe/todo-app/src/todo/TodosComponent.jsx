@@ -21,6 +21,12 @@ class TodosComponent extends Component {
         }));
     }
 
+    handleDelete = (id) => {
+        this.setState(prevState => ({
+            todos: prevState.todos.filter(todo => todo.id !== id)
+        }));
+    }
+
     render() {
         return (
             <div>
@@ -37,6 +43,9 @@ class TodosComponent extends Component {
                             </th>
                             <th>
                                 Description
+                            </th>
+                            <th>
+                                Actions
                             </th>
                         </tr>
                     </thead>
@@ -56,6 +65,14 @@ class TodosComponent extends Component {
                             </td>
                             <td style={todo.completed ? {textDecoration: 'line-through'} : {}}>
                                 {todo.description}
+                            </td>
+                            <td>
+                                <button 
+                                    className="btn btn-danger"
+                                    onClick={() => this.handleDelete(todo.id)}
+                                >
+                                    Delete
+                                </button>
                             </td>
                         </tr>
                         )
