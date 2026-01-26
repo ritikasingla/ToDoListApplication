@@ -39,7 +39,6 @@ class TodosComponent extends Component {
                     </tr>
                     )
                    }
-                    
                 </table>
             </div>
             </div>
