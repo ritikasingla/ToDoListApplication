@@ -37,7 +37,6 @@ class TodosComponent extends Component {
                             {todo.description}
                         </td>
                     </tr>
-
                     )
                    }
                     
