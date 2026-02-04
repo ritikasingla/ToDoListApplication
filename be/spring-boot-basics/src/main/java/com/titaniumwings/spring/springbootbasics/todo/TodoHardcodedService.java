@@ -27,4 +27,21 @@ public class TodoHardcodedService {
 		
 	}
 
+	public Todo deleteTodoById(int id) {
+		Todo todo = findById(id);
+		if (todo != null) {
+			todoList.remove(todo);
+		}
+		return todo;
+	}
+
+	private Todo findById(int id) {
+		for (Todo todo : todoList) {
+			if (todo.getId() == id) {
+				return todo;
+			}
+		}
+		return null;
+	}
+
 }
