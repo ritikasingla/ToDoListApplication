@@ -63,7 +63,7 @@ class TodosComponent extends Component {
                             <td>
                                {todo.id} 
                             </td>
-                            <td style={todo.completed ? {textDecoration: 'line-through'} : {}}>
+                            <td style={todo.completed ? {textDecoration: 'line-through'} : {fontWeight: 'bold', fontSize: '1.2em'}}>
                                 {todo.description}
                             </td>
                             <td>
